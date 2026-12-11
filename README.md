@@ -1,9 +1,9 @@
 # PresentationKit
-![](https://img.shields.io/badge/version-2.0.0-brightgreen.svg)
+![](https://img.shields.io/badge/version-2.1.0-brightgreen.svg)
 
 PresentationKit is a micro iOS Dynamic Framework with the single purpose of presenting `UIViewController`'s, from places within your code where you don't have reference to app's view controller hierarchy. A nice example of use case of this library is from within other libraries that need to present an authentication flow and dismiss it on completion. 
 
-Build using Swift 5.3, Xcode 12.4, supports iOS 12.0+
+Build using Swift 6.2, Xcode 26, supports iOS 15.0+
 
 # Usage
 
